@@ -1,7 +1,7 @@
 import { Produto } from "./Produto";
 
 export class Vela extends Produto {
-    constructor(nomeProduto: string, codigoProduto: number, precoProduto: number, temEstoque: number) {
-        super(nomeProduto, codigoProduto, precoProduto = 19.90, temEstoque);
+    constructor(nomeProduto: string, codigoProduto: number, estoque: number = 5) {
+        super(nomeProduto, codigoProduto, 19.90, estoque);
     }
 }
